@@ -1,0 +1,14 @@
+Project Overview
+This project is a responsive UI template built using HTML and CSS, inspired by a previously deployed website developed during my internship. The goal was to recreate the layout while maintaining clean structure and modern design practices.
+
+My Approach
+
+I followed a section-wise development approach, starting with the layout structure and then styling each section individually. I reused the same logic and techniques that I learned during my internship, focusing on responsiveness, clean CSS, and proper alignment using flexbox and media queries.
+
+Challenges Faced
+
+While building this project, I faced challenges in maintaining responsiveness across different screen sizes, managing complex layouts, and keeping the CSS organized as the file grew larger.
+
+Known Issues
+
+Some hover animations may slightly affect layout consistency on smaller screens, and mobile navigation is currently hidden instead of using a toggle menu.
